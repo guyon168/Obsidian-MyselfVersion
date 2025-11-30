@@ -1,0 +1,316 @@
+{
+  "main": {
+    "id": "e46bc8649e3acad0",
+    "type": "split",
+    "children": [
+      {
+        "id": "32de11951545f52b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c6fa9057c1123359",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/01.大学生策略-小市值缩量反转纯多策略.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01.大学生策略-小市值缩量反转纯多策略"
+            }
+          },
+          {
+            "id": "083d53fe924afb40",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/02.GA策略-截面选币.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02.GA策略-截面选币"
+            }
+          },
+          {
+            "id": "a12c766b1583a3c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/03.黄果树选币系列-纯空策略.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03.黄果树选币系列-纯空策略"
+            }
+          },
+          {
+            "id": "b86a455ee0917c88",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/04.落九天系列-新币纯空策略.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "04.落九天系列-新币纯空策略"
+            }
+          },
+          {
+            "id": "3ad93b5b45ab14ce",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/未命名.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "未命名"
+            }
+          },
+          {
+            "id": "d9ed0652c12f37f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10.Python量化基础处理/量化数据处理/行情数据爬取（CCXT+交易所API）.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "行情数据爬取（CCXT+交易所API）"
+            }
+          },
+          {
+            "id": "495b69af50ef89b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.核心索引/加密货币量化术语表.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "加密货币量化术语表"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "55b6783b258278e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "69f30fea4ac20051",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1bdb8268e61a71ce",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "107fe69db0d193c8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "52d6528ab7862125",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e76706fa398f6739",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f716a1f0b9db154",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "df9f8be2449ec3e3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Welcome 的反向链接列表"
+            }
+          },
+          {
+            "id": "f5b2086bdf06cf7a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "275775f5ba3850f9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8d6353ecf0a7fc40",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "25a7727593b4d56b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false,
+      "sheet-plus:创建 Excel 文件": false,
+      "vscode-editor:新建代码文件": false,
+      "github-sync:Sync with Remote": false
+    }
+  },
+  "active": "1bdb8268e61a71ce",
+  "lastOpenFiles": [
+    "30-平台专属策略学习/彩虹集团学习笔记/01.小组策略/1 号择时策略.md",
+    "30-平台专属策略学习/彩虹集团学习笔记/01.小组策略/2 号选币策略.md",
+    "30-平台专属策略学习/彩虹集团学习笔记/01.小组策略",
+    "00.核心索引/未命名.md",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/05.NBL定投策略",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/04.浪淘沙填充",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/03.浪淘沙轮动",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/02.浪淘沙系列",
+    "00.核心索引/加密货币量化术语表.md",
+    "00.核心索引/平台策略索引.md",
+    "00.核心索引/量化学习地图.md",
+    "00.核心索引/高频问题索引.md",
+    "10.Python量化基础处理/量化数据处理/数据清洗/数据清洗-批量清洗彩虹首行数据.md",
+    "50-部署与运维/02.Docker部署/0.策略容器化封装.md",
+    "000.代码$策略笔记仓库/未命名.base",
+    "000.代码$策略笔记仓库/01.笔记仓库目录.md",
+    "000.代码$策略笔记仓库/软件定位.md",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/01.基础策略/01.大学生策略-小市值缩量反转纯多策略.md",
+    "10.Python量化基础处理/量化数据处理/未命名 2.base",
+    "10.Python量化基础处理/量化数据处理/未命名.base",
+    "10.Python量化基础处理/量化数据处理/未命名 1.base",
+    "10.Python量化基础处理/量化数据处理/下载K线15列数据（win-版）.md",
+    "10.Python量化基础处理/量化数据处理/行情数据爬取（CCXT+交易所API）.md",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/01.基础策略/04.落九天系列-新币纯空策略.md",
+    "10.Python量化基础处理/量化数据处理/数据清洗",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/01.基础策略/03.黄果树选币系列-纯空策略.md",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/01.基础策略/02.GA策略-截面选币.md",
+    "未命名.md",
+    "50-部署与运维/01.环境搭建/01.量化环境配置（python&依赖库）.md",
+    "50-部署与运维/01.环境搭建/02.NVM管理node（API前端&工具）.md",
+    "50-部署与运维/02.Docker部署/02.Docker Compose管理多服务.md",
+    "50-部署与运维/02.Docker部署/03.容器日志查看.md",
+    "01-Inbox/Inbox/2025-11-27.md",
+    "50-部署与运维/03.常用命令集/01.linux服务器操作.md",
+    "50-部署与运维/03.常用命令集/02.交易所API密钥管理.md",
+    "01-Inbox/Inbox/白板test.canvas",
+    "Extras/Attachments/Images/Pasted image 20251127223212.png",
+    "Extras/Attachments/Images/Pasted image 20251127222921.png",
+    "未命名.canvas",
+    "Extras/Attachments/Images/Pasted image 20251127223247.png",
+    "Untitled.canvas"
+  ]
+}
