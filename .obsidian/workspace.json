@@ -6,7 +6,7 @@
       {
         "id": "b5eb5acdfb64b82b",
         "type": "tabs",
-        "dimension": 87.38965952080706,
+        "dimension": 77.60358342665174,
         "children": [
           {
             "id": "192607a737de2bb5",
@@ -26,14 +26,13 @@
             "id": "609a4c2e4178e24a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "python_脚本/BiliNote/排查BiilNote不能直接加载后端数据问题.md",
-                "mode": "source",
-                "source": false
+                "file": "python_脚本/BiliNote/未命名.base",
+                "viewName": "表格"
               },
-              "icon": "lucide-file",
-              "title": "排查BiilNote不能直接加载后端数据问题"
+              "icon": "lucide-table",
+              "title": "未命名"
             }
           }
         ],
@@ -42,7 +41,7 @@
       {
         "id": "e24f5b10813f3d95",
         "type": "tabs",
-        "dimension": 12.610340479192939,
+        "dimension": 22.39641657334827,
         "children": [
           {
             "id": "a085015883f735c2",
@@ -51,7 +50,7 @@
               "type": "mindmap",
               "state": {},
               "icon": "dot-network",
-              "title": "Mind Map of 排查BiilNote不能直接加载后端数据问题"
+              "title": "Mind Map of 未命名"
             }
           }
         ]
@@ -117,7 +116,8 @@
               "title": "notebook-navigator"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -244,9 +244,10 @@
   },
   "active": "609a4c2e4178e24a",
   "lastOpenFiles": [
+    "python_脚本/BiliNote/排查BiilNote不能直接加载后端数据问题.md",
+    "python_脚本/BiliNote/未命名.base",
     "Readme.md",
     "00.核心索引/Readme.md.md",
-    "python_脚本/BiliNote/排查BiilNote不能直接加载后端数据问题.md",
     "python_脚本/BiliNote/优化BiliNote前端笔记封面加载失败问题.md",
     "python_脚本/BiliNote/BiliNote优化日志.md",
     "python_脚本/批量创建文件夹.md",
@@ -281,8 +282,6 @@
     "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/06.浪沧亭系列/浪沧亭船队.md",
     "Extras/Atttachments/Pasted image 20260405034935.png",
     "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/06.浪沧亭系列/浪沧亭策略原理.md",
-    "30-平台专属策略学习/彩虹集团学习笔记/06.直播拆解/260204-当跑通策略之后需要做什么.md",
-    "微信聊天导出工具【豆豆笔记】 - 量化小论坛.pdf",
     "地址追踪演示.canvas",
     "Extras/Atttachments/Pasted image 20260403013903.png",
     "Extras/Atttachments/Pasted image 20260325215730.png",
