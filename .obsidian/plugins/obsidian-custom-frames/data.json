@@ -1,0 +1,41 @@
+{
+  "frames": [
+    {
+      "url": "https://tasks.google.com/embed/?origin=https://calendar.google.com&fullWidth=1",
+      "displayName": "Google Tasks",
+      "icon": "list-checks",
+      "hideOnMobile": true,
+      "addRibbonIcon": false,
+      "openInCenter": false,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "",
+      "customJs": ""
+    },
+    {
+      "url": "https://todoist.com",
+      "displayName": "Todoist",
+      "icon": "list-checks",
+      "hideOnMobile": true,
+      "addRibbonIcon": false,
+      "openInCenter": true,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "/* hide the help, home, search, and productivity overview buttons, create extra space, and prevent toast pop-up from acting weird */\n[aria-label=\"Go to Home view\"], #quick_find, [aria-label=\"Productivity\"], [aria-label=\"Help & Feedback\"] {\n\tdisplay: none !important;\n}\n\n.view_content {\n\tpadding-left: 15px;\n}\n\n.view_header {\n\tpadding-left: 15px;\n\tpadding-top: 10px;\n}\n\n.undo_toast {\n\twidth: 95%;\n}",
+      "customJs": ""
+    },
+    {
+      "url": "https://bbs.quantclass.cn/category/64?search_ids=64",
+      "displayName": "科学家船队",
+      "icon": "",
+      "hideOnMobile": true,
+      "addRibbonIcon": false,
+      "openInCenter": true,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "",
+      "customJs": ""
+    }
+  ],
+  "padding": 5
+}

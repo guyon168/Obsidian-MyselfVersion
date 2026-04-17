@@ -2,5 +2,12 @@
   "promptDelete": false,
   "attachmentFolderPath": "Extras/Atttachments",
   "newFileLocation": "current",
-  "newFileFolderPath": "Inbox"
+  "newFileFolderPath": "Inbox",
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "foldHeading": true
 }

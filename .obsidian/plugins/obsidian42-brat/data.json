@@ -1,0 +1,24 @@
+{
+  "pluginList": [
+    "huachuman/Obsidian-Tabzoom"
+  ],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "huachuman/Obsidian-Tabzoom",
+      "version": ""
+    }
+  ],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": true,
+  "globalTokenName": "",
+  "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": false,
+  "allowIncompatiblePlugins": false
+}

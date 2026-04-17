@@ -4,109 +4,57 @@
     "type": "split",
     "children": [
       {
-        "id": "32de11951545f52b",
+        "id": "b5eb5acdfb64b82b",
         "type": "tabs",
+        "dimension": 87.38965952080706,
         "children": [
           {
-            "id": "c6fa9057c1123359",
+            "id": "192607a737de2bb5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/01.大学生策略-小市值缩量反转纯多策略.md",
+                "file": "000.聚宝异物志仓库(聚宝盆-异物志)/01.笔记仓库目录.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01.大学生策略-小市值缩量反转纯多策略"
+              "title": "01.笔记仓库目录"
             }
           },
           {
-            "id": "083d53fe924afb40",
+            "id": "609a4c2e4178e24a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/02.GA策略-截面选币.md",
+                "file": "python_脚本/BiliNote/排查BiilNote不能直接加载后端数据问题.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02.GA策略-截面选币"
-            }
-          },
-          {
-            "id": "a12c766b1583a3c7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/03.黄果树选币系列-纯空策略.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "03.黄果树选币系列-纯空策略"
-            }
-          },
-          {
-            "id": "b86a455ee0917c88",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/04.落九天系列-新币纯空策略.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "04.落九天系列-新币纯空策略"
-            }
-          },
-          {
-            "id": "3ad93b5b45ab14ce",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "30-平台专属策略学习/彩虹集团学习笔记/01.旗舰策略拆解/01.基础策略/未命名.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "未命名"
-            }
-          },
-          {
-            "id": "d9ed0652c12f37f7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10.Python量化基础处理/量化数据处理/行情数据爬取（CCXT+交易所API）.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "行情数据爬取（CCXT+交易所API）"
-            }
-          },
-          {
-            "id": "495b69af50ef89b7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.核心索引/加密货币量化术语表.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "加密货币量化术语表"
+              "title": "排查BiilNote不能直接加载后端数据问题"
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 1
+      },
+      {
+        "id": "e24f5b10813f3d95",
+        "type": "tabs",
+        "dimension": 12.610340479192939,
+        "children": [
+          {
+            "id": "a085015883f735c2",
+            "type": "leaf",
+            "state": {
+              "type": "mindmap",
+              "state": {},
+              "icon": "dot-network",
+              "title": "Mind Map of 排查BiilNote不能直接加载后端数据问题"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -126,7 +74,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": true
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -139,7 +87,7 @@
               "type": "search",
               "state": {
                 "query": "",
-                "matchingCase": false,
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -158,12 +106,22 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "3c2903c6ac2309a1",
+            "type": "leaf",
+            "state": {
+              "type": "notebook-navigator",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "notebook-navigator"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 479.5124969482422
   },
   "right": {
     "id": "e76706fa398f6739",
@@ -198,11 +156,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "30-平台专属策略学习/彩虹集团学习笔记/06.直播拆解/260204-当跑通策略之后需要做什么.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "260204-当跑通策略之后需要做什么 的出链列表"
             }
           },
           {
@@ -231,7 +190,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "All properties"
+              "title": "添加笔记属性"
             }
           },
           {
@@ -245,72 +204,94 @@
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "c42798d89be070af",
+            "type": "leaf",
+            "state": {
+              "type": "custom-frames-google-tasks",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "custom-frames-google-tasks"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 779.5,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:新建数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:创建新数据库": false,
       "sheet-plus:创建 Excel 文件": false,
       "vscode-editor:新建代码文件": false,
-      "github-sync:Sync with Remote": false
+      "github-sync:Sync with Remote": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "notebook-navigator:笔记本导航器": false,
+      "obsidian42-brat:BRAT": false
     }
   },
-  "active": "1bdb8268e61a71ce",
+  "active": "609a4c2e4178e24a",
   "lastOpenFiles": [
-    "30-平台专属策略学习/彩虹集团学习笔记/01.小组策略/1 号择时策略.md",
-    "30-平台专属策略学习/彩虹集团学习笔记/01.小组策略/2 号选币策略.md",
-    "30-平台专属策略学习/彩虹集团学习笔记/01.小组策略",
-    "00.核心索引/未命名.md",
-    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/05.NBL定投策略",
-    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/04.浪淘沙填充",
-    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/03.浪淘沙轮动",
-    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/02.浪淘沙系列",
-    "00.核心索引/加密货币量化术语表.md",
-    "00.核心索引/平台策略索引.md",
-    "00.核心索引/量化学习地图.md",
-    "00.核心索引/高频问题索引.md",
-    "10.Python量化基础处理/量化数据处理/数据清洗/数据清洗-批量清洗彩虹首行数据.md",
-    "50-部署与运维/02.Docker部署/0.策略容器化封装.md",
-    "000.代码$策略笔记仓库/未命名.base",
-    "000.代码$策略笔记仓库/01.笔记仓库目录.md",
-    "000.代码$策略笔记仓库/软件定位.md",
-    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/01.基础策略/01.大学生策略-小市值缩量反转纯多策略.md",
-    "10.Python量化基础处理/量化数据处理/未命名 2.base",
-    "10.Python量化基础处理/量化数据处理/未命名.base",
-    "10.Python量化基础处理/量化数据处理/未命名 1.base",
-    "10.Python量化基础处理/量化数据处理/下载K线15列数据（win-版）.md",
-    "10.Python量化基础处理/量化数据处理/行情数据爬取（CCXT+交易所API）.md",
-    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/01.基础策略/04.落九天系列-新币纯空策略.md",
-    "10.Python量化基础处理/量化数据处理/数据清洗",
-    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/01.基础策略/03.黄果树选币系列-纯空策略.md",
-    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/01.基础策略/02.GA策略-截面选币.md",
-    "未命名.md",
-    "50-部署与运维/01.环境搭建/01.量化环境配置（python&依赖库）.md",
-    "50-部署与运维/01.环境搭建/02.NVM管理node（API前端&工具）.md",
-    "50-部署与运维/02.Docker部署/02.Docker Compose管理多服务.md",
-    "50-部署与运维/02.Docker部署/03.容器日志查看.md",
+    "Readme.md",
+    "00.核心索引/Readme.md.md",
+    "python_脚本/BiliNote/排查BiilNote不能直接加载后端数据问题.md",
+    "python_脚本/BiliNote/优化BiliNote前端笔记封面加载失败问题.md",
+    "python_脚本/BiliNote/BiliNote优化日志.md",
+    "python_脚本/批量创建文件夹.md",
+    "快捷指令/Macbook触控板手势.md",
+    "python_脚本/BiliNote",
+    "shell_命令/Mac 常用命令&脚本.md",
+    "shell_命令/linux 常用命令&脚本.md",
+    "shell_命令/win 常用命令&批处理.md",
+    "shell_命令/python通用脚本.md",
+    "01-Inbox/01.更新日志.md",
+    "01-Inbox/00.汇总面板.md",
+    "快捷指令/MK如何绘制表格.md",
+    "快捷指令/软链接.md",
+    "Extras/Atttachments/Pasted image 20260413081456.png",
+    "Extras/Atttachments/Pasted image 20260413081440.png",
+    "Extras/Atttachments",
+    "Extras",
+    "Markdown 技巧",
+    "快捷指令",
+    "python_脚本",
+    "shell_命令",
     "01-Inbox/Inbox/2025-11-27.md",
-    "50-部署与运维/03.常用命令集/01.linux服务器操作.md",
-    "50-部署与运维/03.常用命令集/02.交易所API密钥管理.md",
+    "01_更新日志.md",
+    "000.聚宝异物志仓库(聚宝盆-异物志)/01.笔记仓库目录.md",
+    "000.聚宝异物志仓库(聚宝盆-异物志)/软件定位.md",
+    "000.代码$策略笔记仓库/01.笔记仓库目录.md",
+    "VideoNote/260309-策略软知识-.md",
+    "拓展网站/Trilium 笔记.md",
+    "70-软件技巧/Obsidian技巧/设置&功能演示/Obsidian 软链接，解决了文件管理的最大痛点.md",
+    "VideoNote",
+    "未命名文件夹",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/06.浪沧亭系列/浪沧亭船队.md",
+    "Extras/Atttachments/Pasted image 20260405034935.png",
+    "30-平台专属策略学习/彩虹集团学习笔记/02.旗舰策略拆解/06.浪沧亭系列/浪沧亭策略原理.md",
+    "30-平台专属策略学习/彩虹集团学习笔记/06.直播拆解/260204-当跑通策略之后需要做什么.md",
+    "微信聊天导出工具【豆豆笔记】 - 量化小论坛.pdf",
+    "地址追踪演示.canvas",
+    "Extras/Atttachments/Pasted image 20260403013903.png",
+    "Extras/Atttachments/Pasted image 20260325215730.png",
+    "Extras/Atttachments/Pasted image 20260325215547.png",
+    "Extras/Atttachments/Pasted image 20260325215502.png",
+    "Extras/Atttachments/Pasted image 20260325215421.png",
+    "Extras/Atttachments/Pasted image 20260325215017.png",
+    "Extras/Atttachments/Pasted image 20260325214149.png",
     "01-Inbox/Inbox/白板test.canvas",
-    "Extras/Attachments/Images/Pasted image 20251127223212.png",
-    "Extras/Attachments/Images/Pasted image 20251127222921.png",
-    "未命名.canvas",
-    "Extras/Attachments/Images/Pasted image 20251127223247.png",
     "Untitled.canvas"
   ]
 }

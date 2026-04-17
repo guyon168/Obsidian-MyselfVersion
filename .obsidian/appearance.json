@@ -1,7 +1,7 @@
 {
   "nativeMenus": true,
   "baseFontSizeAction": true,
-  "baseFontSize": 12,
+  "baseFontSize": 21,
   "showRibbon": true,
   "showViewHeader": true,
   "cssTheme": "Blue Topaz"
